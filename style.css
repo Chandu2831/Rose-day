@@ -1,0 +1,58 @@
+body {
+    margin: 0;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    font-family: 'Segoe UI', sans-serif;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.card {
+    background: white;
+    margin: 40px auto;
+    padding: 25px;
+    width: 90%;
+    max-width: 400px;
+    border-radius: 25px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+.love-text {
+    font-size: 16px;
+    color: #444;
+}
+
+button {
+    background: #ff4d6d;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    margin-top: 15px;
+}
+
+#countdown {
+    margin: 15px 0;
+    font-weight: bold;
+    color: #b3003b;
+}
+
+.hidden {
+    display: none;
+}
+
+.rose {
+    position: fixed;
+    bottom: -50px;
+    font-size: 35px;
+    animation: float 6s infinite;
+    left: 10%;
+}
+
+.rose2 { left: 50%; animation-delay: 2s; }
+.rose3 { left: 80%; animation-delay: 4s; }
+
+@keyframes float {
+    from { transform: translateY(0); opacity: 1; }
+    to { transform: translateY(-600px); opacity: 0; }
+}

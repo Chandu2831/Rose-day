@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Happy Rose Day 🌹</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="card">
+    <h1>🌹 Happy Rose Day 🌹</h1>
+
+    
+    <p class="love-text">
+        I couldn’t give you a real rose…  
+        so I coded one with all my love 💻❤️
+    </p>
+
+    <div id="countdown"></div>
+
+    <button onclick="unlockLove()">💌 Unlock My Love</button>
+
+    <div id="secret" class="hidden">
+        <h3>❤️ Why I Love You ❤️</h3>
+        <p>{{ reason }}</p>
+        <small>Refresh for more 💕</small>
+    </div>
+</div>
+
+<div class="rose">🌹</div>
+<div class="rose rose2">🌹</div>
+<div class="rose rose3">🌹</div>
+
+<script>
+function unlockLove() {
+    document.getElementById("secret").classList.remove("hidden");
+}
+
+const targetDate = new Date("Feb 7, 2026 00:00:00").getTime();
+
+setInterval(() => {
+    const now = new Date().getTime();
+    const diff = targetDate - now;
+
+    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+    const mins = Math.floor((diff / (1000 * 60)) % 60);
+    const secs = Math.floor((diff / 1000) % 60);
+
+    document.getElementById("countdown").innerHTML =
+        `🌹 Rose Day Countdown 🌹<br>${days}d ${hours}h ${mins}m ${secs}s`;
+}, 1000);
+</script>
+
+</body>
+</html>
